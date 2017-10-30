@@ -1,0 +1,1 @@
+Created by Mitja Guštin, dipl.fil. Please  file an Issue, if you need help pr contact me via email: gustinmi [at] gmail [dot] com.
